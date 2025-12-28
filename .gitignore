@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Django
+*.log
+local_settings.py
+media/
+staticfiles/
+
+# Environments
+.env
+.venv/
+.env-django311/
+
+# IDE/Tools
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# SQLite
+*.sqlite3
+
+# Node
+node_modules/
